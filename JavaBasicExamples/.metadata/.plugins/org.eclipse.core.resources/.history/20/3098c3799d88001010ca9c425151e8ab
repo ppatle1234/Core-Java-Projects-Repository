@@ -1,0 +1,8 @@
+package com.forloop.core;
+
+public class ProtectedExample {
+
+	public static void main(String[] args) {
+		
+	}
+}

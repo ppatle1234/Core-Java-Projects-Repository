@@ -1,0 +1,12 @@
+package com.statics.core;
+
+ /*   final class Company {
+	
+      }
+
+      class Salary extends Company{     // final Class Cant Extends
+	
+      }     */
+public class Final {
+
+}

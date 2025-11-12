@@ -1,0 +1,27 @@
+package com.statics.core;
+
+class Customer {
+
+	static class Product {       // static class
+		
+	}
+	
+}
+
+public class StaticEx {
+
+	static {
+	    System.out.println("Full Stack Java Development.");	   // static block
+	}
+	
+	static {
+		System.out.println("Static Block Execution.");        // static block
+	}
+	
+	public static void main(String[] args) {
+		System.out.println("Main Method Execution.");
+		
+	}  
+	
+	
+}

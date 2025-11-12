@@ -1,0 +1,14 @@
+package com.forloop.core;
+
+public class DoWhileLoopEx {
+
+	public static void main(String[] args) {
+		
+		do {
+          int i = 1;
+          System.out.println(i);
+		} while() {
+			
+		}
+	}
+}

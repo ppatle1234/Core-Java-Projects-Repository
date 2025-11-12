@@ -1,0 +1,42 @@
+package com.statics.core;
+
+class Customer {
+
+	static class Product {       // static class
+		
+	}
+	
+}
+
+public class StaticEx {
+
+	static int empcode = 1211;
+	
+	static {
+	    System.out.println("Full Stack Java Development.");	   // static block
+	}
+	
+	static {
+		System.out.println("Static Block Execution.");        // static block
+	}
+	
+	public static void main(String[] args) {
+		System.out.println("Main Method Execution.");
+		
+		show();
+		
+		StaticEx stat = new StaticEx();
+		stat.display();
+	}  
+	
+	static void show() {
+		static int empcode = 1211;
+		System.out.println("Show Method");
+	}
+	
+	void display() {
+		System.out.println("Display Method");
+	}
+	
+	
+}

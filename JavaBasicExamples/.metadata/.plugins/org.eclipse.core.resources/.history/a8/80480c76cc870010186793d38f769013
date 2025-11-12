@@ -1,0 +1,8 @@
+package com.fullstack.core;
+
+public class HelloWorld {
+
+	public static void main(String[] args) {
+		
+	}
+}

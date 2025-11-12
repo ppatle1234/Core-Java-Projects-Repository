@@ -1,0 +1,24 @@
+package com.statics.core;
+
+ /*   final class Company {
+	
+      }
+
+      class Salary extends Company{     // final Class Cant Extends
+	
+      }     */
+
+class Company {
+	
+	void show(int custId, String custName) {
+		System.out.println("\n Cust Id : " + custId + "\n Cust Name : " + custName);
+	}
+}
+
+class Salary extends Company{     // final Class Cant Extends
+
+}  
+
+public class Final {
+
+}

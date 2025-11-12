@@ -1,0 +1,8 @@
+package com.statics.core;
+
+public class StaticEx {
+
+	public static void main(String[] args) {
+		System.out.println("Main Method Execution.");
+	}
+}

@@ -1,0 +1,7 @@
+package com.typecasting.core;
+
+public class UpCastingEx {
+
+	int empSalary = 9800;
+	double employeeSalary = empSalary;
+}

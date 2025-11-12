@@ -1,0 +1,11 @@
+package com.fullstack.core;
+
+import java.util.Scanner;
+
+public class NestedIfElseExample {
+
+	public static void main(String[] args) {
+		
+		Scanner scanner = new Scanner(System.in);
+	}
+}

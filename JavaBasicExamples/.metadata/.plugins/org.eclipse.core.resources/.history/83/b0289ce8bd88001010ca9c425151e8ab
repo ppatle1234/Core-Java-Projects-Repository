@@ -1,0 +1,5 @@
+package com.enums.hrm.model;
+
+public class Employee {
+
+}

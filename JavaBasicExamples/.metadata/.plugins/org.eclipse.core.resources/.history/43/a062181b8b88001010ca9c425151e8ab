@@ -1,0 +1,30 @@
+package com.statics.core;
+
+ /*   final class Company {
+	
+      }
+
+      class Salary extends Company{     // final Class Cant Extends
+	
+      }     */
+
+/* class Company {
+	 
+	// final Method Cant Override
+    final void show(int custId, String custName) {
+		System.out.println("\n Cust Id : " + custId + "\n Cust Name : " + custName);
+	}
+}
+
+  class Salary extends Company{     // final Class Cant Extends
+
+	@Override
+	void show(int custId, String custName) {
+		// TODO Auto-generated method stub
+		super.show(custId, custName);
+	}
+ }     */
+
+public class Final {
+
+}

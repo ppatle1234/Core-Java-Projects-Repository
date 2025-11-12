@@ -1,0 +1,5 @@
+package com.forloop.core;
+
+public class ProtectedExample {
+
+}

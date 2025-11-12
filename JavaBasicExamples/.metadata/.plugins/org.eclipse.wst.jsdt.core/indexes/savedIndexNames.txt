@@ -1,0 +1,15 @@
+INDEX VERSION 1.4+C:\Users\lenovo\eclipse-workspace\JavaBasicExamples\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+3285135714.index
+3396325361.index
+4121806935.index
+2182772958.index
+3758376911.index
+3846109317.index
+2155982371.index
+3618253467.index
+3042281222.index
+3977695340.index
+3742892506.index
+1224800188.index
+3541581859.index
+4153459630.index

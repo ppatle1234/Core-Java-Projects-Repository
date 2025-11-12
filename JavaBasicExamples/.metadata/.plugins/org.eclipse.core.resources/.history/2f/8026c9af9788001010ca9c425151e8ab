@@ -1,0 +1,9 @@
+package com.accessmodifires.core;
+
+class Employee {
+	
+}
+
+public class AccessModifierExample {
+
+}

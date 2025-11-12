@@ -1,0 +1,16 @@
+package com.fullstack.core;
+
+import java.util.Scanner;
+
+public class SwitchCaseExample {
+
+	public static void main(String[] args) {
+		
+		Scanner scanner = new Scanner(System.in);
+		System.out.println("\n Please enter your choice \n 1. Add \n 2. Sub \n 3. Mul "
+				+ "\n 4. Div");
+		
+		int ch = scanner.nextInt();
+		int n1 = 20, n2 = 10;
+	}
+}

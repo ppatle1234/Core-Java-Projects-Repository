@@ -1,0 +1,8 @@
+package com.fullstack.core;
+
+public class IfExample {
+
+	public static void main(String[] args) {
+		
+	}
+}

@@ -1,0 +1,8 @@
+package com.forloop.core;
+
+public class ForLoopEx {
+
+	public static void main(String[] args) {
+		
+	}
+}

@@ -1,0 +1,9 @@
+package com.fullstack.core;
+
+public class ArithmeticExpression {
+
+	public static void main(String[] args) {
+		
+		int n1 = 20, n2 = 10, result ;
+	}
+}

@@ -1,0 +1,14 @@
+package com.enums.hrm.model;
+
+import com.enums.hrm.constant.EmployeeStatus;
+
+public class Employee {
+
+	private int empId;
+	
+	private String empName;
+	
+	private double empSalary;
+	
+	private EmployeeStatus employeeStatus;
+}

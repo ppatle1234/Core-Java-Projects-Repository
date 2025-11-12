@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="java.security.DomainCombiner"/>
+    <fullyQualifiedTypeName name="com.fullstack.core.IfExample"/>
+    <fullyQualifiedTypeName name="javax.sql.rowset.JoinRowSet"/>
+    <fullyQualifiedTypeName name="javax.swing.text.StyledEditorKit.ForegroundAction"/>
+    <fullyQualifiedTypeName name="com.statics.core.StaticEx"/>
+    <fullyQualifiedTypeName name="com.statics.core.Customer"/>
+    <fullyQualifiedTypeName name="com.statics.core.Company"/>
+    <fullyQualifiedTypeName name="com.statics.core.Salary"/>
+    <fullyQualifiedTypeName name="com.accessmodifires.core.Employee"/>
+    <fullyQualifiedTypeName name="com.forloop.core.ProtectedExample"/>
+    <fullyQualifiedTypeName name="com.accessmodifires.core.AccessModifierExample"/>
+    <fullyQualifiedTypeName name="java.lang.Double"/>
+    <fullyQualifiedTypeName name="java.lang.Integer"/>
+    <fullyQualifiedTypeName name="com.enums.hrm.model.Employee"/>
+    <fullyQualifiedTypeName name="com.enums.hrm.constant.EmployeeStatus"/>
+    <fullyQualifiedTypeName name="java.util.TooManyListenersException"/>
+    <fullyQualifiedTypeName name="java.util.Scanner"/>
+    <fullyQualifiedTypeName name="java.util.stream.Stream"/>
+    <fullyQualifiedTypeName name="java.lang.String"/>
+    <fullyQualifiedTypeName name="java.lang.constant.ConstantDescs"/>
+    <fullyQualifiedTypeName name="java.lang.System"/>
+</qualifiedTypeNameHistroy>

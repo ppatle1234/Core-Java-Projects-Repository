@@ -1,0 +1,11 @@
+package com.typecasting.core;
+
+public class TypeCastEx {
+
+	public static void main(String[] args) {
+		
+		String empCode = "9065";
+		int employeeCode = Integer.parseInt(empCode);
+		System.out.println(employeeCode);
+	}
+}

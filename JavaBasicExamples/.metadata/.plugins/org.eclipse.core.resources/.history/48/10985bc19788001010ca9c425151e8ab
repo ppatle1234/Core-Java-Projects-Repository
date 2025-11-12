@@ -1,0 +1,11 @@
+package com.accessmodifires.core;
+
+class Employee {
+	
+	private int empId = 101;
+	String empName = "Prashant";
+}
+
+public class AccessModifierExample {
+
+}
